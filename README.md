@@ -4,7 +4,7 @@ Plan de respuesta a incidente de ransomware desarrollado sobre el marco de ciber
 
 ## Contenido del repositorio
 
-- `Plan_Respuesta_Ransomware_TechCo.docx` — documento completo, listo para entrega e impresión.
+- `Plan_Respuesta_Ransomware_TechCo.pdf` — documento completo, listo para entrega e impresión.
 
 ## Contexto del ejercicio
 
